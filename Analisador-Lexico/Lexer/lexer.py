@@ -28,6 +28,8 @@ reserved = {
     'PRINT': 'PRINT',
     'WRITE': 'WRITE',
     'STOP': 'STOP',
+    'FUNCTION': 'FUNCTION',
+    'SUBROUTINE': 'SUBROUTINE',
     'CALL': 'CALL',
     'RETURN': 'RETURN',
 }
